@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>TinyTail Puppies | Gallery</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<meta property="og:title" content="TinyTail Puppies">
+<meta property="og:description" content="Premium toy-breed puppies — health-focused, family raised, and ready for loving homes.">
+<meta property="og:image" content="assets/img/og-image.png">
+<meta property="og:type" content="website">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="TinyTail Puppies Home">
+      <img class="brand-logo" src="assets/img/logo.png" alt="TinyTail Puppies logo">
+      <div class="brand-meta">
+        <div class="brand-title">TinyTail Puppies</div>
+        <div class="brand-sub">Atlanta • Houston • St. Louis</div>
+      </div>
+    </a>
+
+    <nav class="navlinks" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="available.html">Available</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="breeds.html">Breeds</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="apply.html">Apply</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn secondary small" href="https://www.tiktok.com/@tinytailpuppies?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">TikTok</a>
+      <button id="menuBtn" class="btn small" type="button" aria-label="Open menu">Menu</button>
+    </div>
+  </div>
+
+  <div id="menuPanel" class="menuPanel container" aria-label="Mobile menu">
+    <a href="index.html">Home</a>
+    <a href="available.html">Available</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="breeds.html">Breeds</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="apply.html">Apply</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+<main>
+<section class="hero"><div class="container"><div class="card hero-card"><span class="tag">Gallery</span><h1>Photo gallery</h1><p>Tap any image to view full size.</p></div></div></section>
+<section class="section"><div class="container"><div class="gallery-grid"><a class="g-item" href="assets/img/pearl.jpg" data-lightbox><img src="assets/img/pearl.jpg" alt="Pearl"><div class="g-cap">Pearl</div></a>
+<a class="g-item" href="assets/img/ivory.jpg" data-lightbox><img src="assets/img/ivory.jpg" alt="Ivory"><div class="g-cap">Ivory</div></a>
+<a class="g-item" href="assets/img/snowy.jpg" data-lightbox><img src="assets/img/snowy.jpg" alt="Snowy"><div class="g-cap">Snowy</div></a>
+<a class="g-item" href="assets/img/poppy.jpg" data-lightbox><img src="assets/img/poppy.jpg" alt="Poppy"><div class="g-cap">Poppy</div></a>
+<a class="g-item" href="assets/img/oreo.jpg" data-lightbox><img src="assets/img/oreo.jpg" alt="Oreo"><div class="g-cap">Oreo</div></a>
+<a class="g-item" href="assets/img/misty.jpg" data-lightbox><img src="assets/img/misty.jpg" alt="Misty"><div class="g-cap">Misty</div></a>
+<a class="g-item" href="assets/img/sonata.jpg" data-lightbox><img src="assets/img/sonata.jpg" alt="Sonata"><div class="g-cap">Sonata</div></a>
+<a class="g-item" href="assets/img/parents-1.jpg" data-lightbox><img src="assets/img/parents-1.jpg" alt="Adults — outdoor"><div class="g-cap">Adults — outdoor</div></a>
+<a class="g-item" href="assets/img/parents-2.jpg" data-lightbox><img src="assets/img/parents-2.jpg" alt="Adults — outdoor"><div class="g-cap">Adults — outdoor</div></a>
+<a class="g-item" href="assets/img/atlas.jpg" data-lightbox><img src="assets/img/atlas.jpg" alt="Adult — sire"><div class="g-cap">Adult — sire</div></a></div></div></section>
+<div id="lightbox" class="lightbox" aria-hidden="true">
+  <button id="lightboxClose" class="btn secondary small close" type="button">Close</button>
+  <img id="lightboxImg" alt="Expanded photo">
+</div>
+</main>
+<footer class="footer">
+  <div class="container foot-grid">
+    <div>
+      <div class="brand-title">TinyTail Puppies</div>
+      <p class="mini">Premium, family-raised pups with clear communication from first message to pickup/delivery.</p>
+      <div class="badges">
+        <span class="b">Vet-guided care</span>
+        <span class="b">Health records</span>
+        <span class="b">Pickup / Delivery</span>
+        <span class="b">Support after pickup</span>
+      </div>
+    </div>
+
+    <div>
+      <h3>Quick links</h3>
+      <div class="mini links-col">
+        <a href="available.html">Available puppies</a>
+        <a href="apply.html">Apply</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="policies.html">Policies</a>
+      </div>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <div class="mini">
+        <div>Email: <a href="mailto:tinytailpuppies@gmail.com">tinytailpuppies@gmail.com</a></div>
+        <div>TikTok: <a href="https://www.tiktok.com/@tinytailpuppies?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">@tinytailpuppies</a></div>
+        <div class="hr"></div>
+        <small>© <span id="year"></span> TinyTail Puppies. All rights reserved.</small>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
