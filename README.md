@@ -1,2 +1,2 @@
 # tinytailpuppies
-Luxury-style GitHub Pages website for TinyTail Puppies: gallery, pricing, and inquiry form.
+TinyTail Puppies official site — premium puppy listings, adoption process, delivery info & FAQs.
